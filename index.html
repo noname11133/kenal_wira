@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apakah Kamu Mengenal Saya?</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- Halaman 1 -->
+    <div id="halaman1" class="halaman aktif">
+      <h1>Apakah kamu mengenal Wiraa?</h1>
+      <button class="btn-hijau" onclick="bukaHalaman('halaman2')">Tau banget 😎</button>
+      <button class="btn-merah" onclick="bukaHalaman('halaman3')">Tidak tau 😅</button>
+    </div>
+
+    <!-- Halaman 2 -->
+    <div id="halaman2" class="halaman">
+      <h1>Menurut kamu aku ganteng gak? 😏</h1>
+      <div id="tombolArea">
+        <button class="btn-hijau" onclick="bukaHalaman('halaman5')">Ganteng 😍</button>
+        <button class="btn-merah" id="btnTidak" onclick="kabur()">Tidak 😂</button>
+      </div>
+    </div>
+
+    <!-- Halaman 3 -->
+    <div id="halaman3" class="halaman">
+      <div class="ikon-besar">🤨</div>
+      <h1>Yang bener aje, rugi dong!</h1>
+      <button class="btn-kembali" onclick="bukaHalaman('halaman1')">⬅️ Kembali</button>
+    </div>
+
+    <!-- Halaman 5 (pertanyaan) -->
+    <div id="halaman5" class="halaman">
+      <div class="ikon-besar">😉</div>
+      <h1>coba ungkapin</h1>
+      <form id="formPertanyaan">
+        <p>1️⃣ Siapa nama kamu?</p>
+        <input type="text" name="nama" required /><br />
+
+        <p>2️⃣ Film favoritmu?</p>
+        <input type="text" name="film" required /><br />
+
+        <p>3️⃣ Lagu favoritmu?</p>
+        <input type="text" name="lagu" required /><br />
+
+        <p>4️⃣ First impression kamu tentang Wira?</p>
+        <input type="text" name="kesan" required /><br />
+
+        <p>5️⃣ Hal apa yang jelek dari Wira? </p>
+        <input type="text" name="jelek" required /><br />
+
+        <button type="submit" class="btn-hijau">Kirim Jawaban 🚀</button>
+      </form>
+      <button class="btn-kembali" onclick="bukaHalaman('halaman1')">⬅️ Kembali</button>
+    </div>
+
+    <!-- Halaman 6 (setelah kirim) -->
+    <div id="halaman6" class="halaman">
+      <div class="ikon-besar">💌</div>
+      <h1>Terima kasih atas jawabannya!</h1>
+      <p>Jawaban kamu tersimpan dengan aman di browser ini 😉</p>
+      <button class="btn-kembali" onclick="bukaHalaman('halaman1')">🏠 Kembali ke Awal</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

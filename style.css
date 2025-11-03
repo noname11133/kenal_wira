@@ -1,0 +1,65 @@
+* {
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #74ebd5, #acb6e5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  transition: background 0.6s ease;
+}
+
+.container {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 40px 30px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.2);
+  width: 90%;
+  max-width: 420px;
+  animation: fadeIn 0.7s ease-in-out;
+  position: relative;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.8); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+h1 {
+  color: #333;
+  margin-bottom: 30px;
+}
+
+button {
+  padding: 12px 25px;
+  margin: 10px;
+  font-size: 1.1em;
+  border: none;
+  border-radius: 12px;
+  color: #fff;
+  cursor: pointer;
+  transition: transform 0.3s, opacity 0.3s;
+  position: relative;
+}
+
+button:hover {
+  transform: scale(1.1);
+  opacity: 0.9;
+}
+
+.btn-hijau { background-color: #28a745; }
+.btn-merah { background-color: #e63946; }
+.btn-kembali { background-color: #007bff; margin-top: 20px; }
+
+.halaman { display: none; }
+.aktif { display: block; }
+
+.ikon-besar { font-size: 80px; margin-bottom: 15px; }
